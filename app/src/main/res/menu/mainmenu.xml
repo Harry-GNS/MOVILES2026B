@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/li_perfil"
+        android:icon="@drawable/chatgpt_image_jul_6__2026__07_40_35_am"
+        android:title="li_perfil"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/li_cita"
+        android:title="li_cita"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/li_acercade"
+        android:title="li_acercade"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/li_cerrar"
+        android:icon="@drawable/baseline_exit_to_app_24"
+        android:title="li_cerrar"
+        app:showAsAction="always" />
+</menu>

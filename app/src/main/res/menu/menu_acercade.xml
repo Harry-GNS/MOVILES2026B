@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/item_informacion"
+        android:title="Información">
+        <menu>
+            <item
+                android:id="@+id/subitem_version"
+                android:title="Versión de la App" />
+            <item
+                android:id="@+id/subitem_licencia"
+                android:title="Licencia" />
+            <item
+                android:id="@+id/subitem_volver1"
+                android:title="Volver" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/item_contacto"
+        android:title="Contacto">
+        <menu>
+            <item
+                android:id="@+id/subitem_email"
+                android:title="Enviar Correo" />
+            <item
+                android:id="@+id/subitem_soporte"
+                android:title="Soporte Técnico" />
+            <item
+                android:id="@+id/subitem_volver2"
+                android:title="Volver" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/item_volver"
+        android:title="Volver" />
+</menu>

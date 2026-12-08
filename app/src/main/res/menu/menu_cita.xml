@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/item_nueva_cita"
+        android:title="Nueva Cita" />
+    <item
+        android:id="@+id/item_cancelar_cita"
+        android:title="Cancelar Cita" />
+    <item
+        android:id="@+id/item_reprogramar_cita"
+        android:title="Reprogramar Cita" />
+    <item
+        android:id="@+id/item_volver"
+        android:title="Volver" />
+</menu>
